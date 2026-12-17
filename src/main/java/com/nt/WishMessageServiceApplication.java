@@ -4,10 +4,10 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class WelcomeServiceApplication {
+public class WishMessageServiceApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(WelcomeServiceApplication.class, args);
+		SpringApplication.run(WishMessageServiceApplication.class, args);
 	}
 
 }

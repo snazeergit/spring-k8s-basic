@@ -1,10 +1,10 @@
 apiVersion: v1 # Kubernetes API version
 kind: Service # Kubernetes resource kind we are creating
 metadata: # Metadata of the resource kind we are creating
-  name: welcome-service-svc
+  name: wish-msg-app-svc
 spec:
   selector:
-    app: welcome-service
+    app: spring-k8s-basic
   ports:
     - protocol: "TCP"
       port: 8080 # The port that the service is running on in the cluster
