@@ -3,13 +3,15 @@ package com.nt.service;
 import org.springframework.stereotype.Service;
 
 import java.time.LocalTime;
+import java.time.ZoneId;
 
 @Service
 public class WishMessageServiceImpl implements WishMessageService {
 
     @Override
     public String greetMessage(String name) {
-        int hour = LocalTime.now().getHour();
+        //For consistent India time regardless of the container’s timezone
+        int hour = LocalTime.now(ZoneId.of("Asia/Kolkata")).getHour();
 
         String greeting;
         if (hour < 12) {
